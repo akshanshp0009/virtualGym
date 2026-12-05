@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Virtual Gym - Login</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Virtual Gym</h1>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="index.html#about">About</a>
+            <a href="login.html">Login</a>
+            <a href="register.html">Register</a>
+        </nav>
+    </header>
+
+    <main class="form-page">
+        <form class="form-box" onsubmit="return loginUser()">
+            <h2>Login</h2>
+            <label for="loginEmail">Email</label>
+            <input type="email" id="loginEmail" placeholder="Enter your email" required>
+
+            <label for="loginPassword">Password</label>
+            <input type="password" id="loginPassword" placeholder="Enter your password" required>
+
+            <button type="submit" onclick="handleclick">Login</button>
+            <p id="loginMessage" class="message"></p>
+            <p>Don't have an account? <a href="register.html">Register here</a></p>
+        </form>
+    </main>
+
+    <footer><p>© 2026 Virtual Gym</p></footer>
+    <script src="script.js"></script>
+</body>
+</html>
